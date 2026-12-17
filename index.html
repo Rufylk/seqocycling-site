@@ -50,6 +50,16 @@
   .btn-ghost{display:inline-block;border:1px solid #555;color:var(--paper);text-decoration:none;padding:14px 24px;border-radius:999px;font-size:16px}
   .btn-ghost:hover{border-color:var(--oat);color:var(--oat)}
   .privacy{margin-top:16px;font-size:13px;color:#8f8a7d}
+  .signup{margin-top:48px;max-width:560px}
+  .signup label{display:block;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--oat);margin-bottom:12px}
+  .signup .row{display:flex;gap:10px;flex-wrap:wrap}
+  .signup input[type=email]{flex:1 1 240px;min-width:0;background:#1a1a1a;border:1px solid #444;color:var(--paper);font:inherit;font-size:16px;padding:14px 20px;border-radius:999px}
+  .signup input[type=email]:focus{outline:none;border-color:var(--oat)}
+  .signup button{border:0;cursor:pointer;font-family:inherit}
+  .signup .thanks{display:none;font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--oat)}
+  .signup.done .row,.signup.done label{display:none}
+  .signup.done .thanks{display:block}
+  .cta.links{margin-top:28px}
   footer{border-top:1px solid #2a2a2a;padding:26px 28px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13px;color:#8f8a7d}
   footer a{color:#b9b4a8;text-decoration:none}
   footer a:hover{color:var(--oat)}
@@ -90,17 +100,32 @@
       <div class="l2">Latin for &ldquo;to pursue&rdquo;.</div>
     </div>
 
-    <div class="cta">
-      <a class="btn" href="mailto:hello@seqocycling.com?subject=Drop%20one%20list&body=Hi%20seqo%20%E2%80%94%20please%20add%20me%20to%20the%20drop-one%20list.">Join the drop-one list</a>
+    <!-- Sign-up form: posts to Kit (kit.com). Replace form 10348081 in Kit. -->
+    <form class="signup" id="signup" action="https://app.kit.com/forms/10348081/subscriptions" method="post" target="kit-frame">
+      <label for="email">Join the drop-one list</label>
+      <div class="row">
+        <input type="email" id="email" name="email_address" placeholder="Your email" autocomplete="email" required>
+        <button class="btn" type="submit">Join</button>
+      </div>
+      <p class="thanks">Thanks. Check your inbox to confirm, and you will hear about drop one first.</p>
+    </form>
+    <iframe name="kit-frame" title="sign-up" style="display:none"></iframe>
+    <p class="privacy">We only use your address to tell you about drop one &mdash; no spam, and you can unsubscribe at any time.</p>
+
+    <div class="cta links">
       <a class="btn-ghost" href="mailto:hello@seqocycling.com">hello@seqocycling.com</a>
       <a class="btn-ghost" href="https://www.instagram.com/seqocycling/" target="_blank" rel="noopener">Instagram &mdash; @seqocycling</a>
     </div>
-    <p class="privacy">Joining sends us an email. We only use your address to tell you about drop one &mdash; no spam, and you can ask to be removed at any time.</p>
   </main>
 
   <footer>
     <div>&copy; 2026 seqo</div>
     <div><a href="mailto:hello@seqocycling.com">hello@seqocycling.com</a> &middot; <a href="mailto:support@seqocycling.com">support@seqocycling.com</a></div>
   </footer>
+<script>
+  document.getElementById('signup').addEventListener('submit',function(){
+    var f=this; setTimeout(function(){f.classList.add('done')},400);
+  });
+</script>
 </body>
 </html>
