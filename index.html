@@ -59,6 +59,8 @@
   .signup .thanks{display:none;font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--oat)}
   .signup.done .row,.signup.done label{display:none}
   .signup.done .thanks{display:block}
+  .signup .thanks.back,.signup.done.returning .thanks:not(.back){display:none}
+  .signup.done.returning .thanks.back{display:block}
   .cta.links{margin-top:28px}
   footer{border-top:1px solid #2a2a2a;padding:26px 28px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13px;color:#8f8a7d}
   footer a{color:#b9b4a8;text-decoration:none}
@@ -107,7 +109,8 @@
         <input type="email" id="email" name="email_address" placeholder="Your email" autocomplete="email" required>
         <button class="btn" type="submit">Join</button>
       </div>
-      <p class="thanks">YouThanks. Check your inbox to confirm, and you will hear about drop one first.rsquo;re on the list. You will hear about drop one first.</p>
+      <p class="thanks">You&rsquo;re on the list. You&rsquo;ll hear about drop one first.</p>
+      <p class="thanks back">You&rsquo;re already on the list. Sit tight, you&rsquo;ll be the first to know when drop one lands.</p>
     </form>
     <iframe name="kit-frame" title="sign-up" style="display:none"></iframe>
     <p class="privacy">We only use your address to tell you about drop one &mdash; no spam, and you can unsubscribe at any time.</p>
@@ -125,7 +128,9 @@
 <script>
   document.getElementById('signup').addEventListener('submit',function(){
     var f=this; setTimeout(function(){f.classList.add('done')},400);
+    try{localStorage.setItem('seqo_on_list','1')}catch(e){}
   });
+  try{if(localStorage.getItem('seqo_on_list')){document.getElementById('signup').classList.add('done','returning')}}catch(e){}
 </script>
 </body>
 </html>
