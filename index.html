@@ -3,126 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>seqo — the privilege to pursue</title>
-<meta name="description" content="seqo — cycling kit for racing, gravel, and everything between. Drop one in the making.">
-<meta property="og:title" content="seqo — the privilege to pursue">
-<meta property="og:description" content="Independent cycling kit, built from scratch. Drop one in the making.">
+<title>seqo | The privilege to pursue</title>
+<meta name="description" content="seqo is a new cycling clothing brand. Sign up to hear first about the first drop.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://seqocycling.com/">
+<meta property="og:title" content="seqo | The privilege to pursue">
+<meta property="og:description" content="A new cycling clothing brand. Sign up to hear first about the first drop.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://seqocycling.com/">
-<meta property="og:image" content="https://seqocycling.com/og.png">
+<meta property="og:image" content="https://seqocycling.com/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="seqo — The privilege to pursue.">
+<meta property="og:image:alt" content="seqo. The privilege to pursue.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://seqocycling.com/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23121212'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23D3C4A8' text-anchor='middle'%3Es%3C/text%3E%3C/svg%3E">
+<meta name="twitter:image" content="https://seqocycling.com/og.png?v=2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-weight='bold' font-size='38' fill='%23D3C4A8' text-anchor='middle'%3Es%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..800,100&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --graphite:#2C2C30; --midnight:#14161C; --oat:#D3C4A8; --black:#121212; --paper:#F4EFE6;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{background:var(--black);color:var(--paper);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6}
-  a{color:inherit}
-  .wrap{max-width:880px;margin:0 auto;padding:0 28px}
-  /* Hero: graphite fading to midnight, like the drop-one jersey */
-  .hero{background:linear-gradient(180deg,var(--graphite) 0%,var(--midnight) 100%);padding:88px 0 72px;border-bottom:3px solid var(--oat)}
-  .pron{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#b9b4a8;margin-bottom:10px}
-  h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(72px,16vw,168px);line-height:.95;color:var(--oat)}
-  .tagline{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(26px,5vw,44px);margin-top:26px;color:#fff}
-  .sub{margin-top:14px;font-size:18px;max-width:560px;color:#e8e2d4}
-  main.wrap{padding-top:72px;padding-bottom:48px}
-  h2{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.15;margin-bottom:18px}
-  h2 .dot{color:var(--oat)}
-  p.lede{font-size:19px;color:#e8e2d4;max-width:640px}
-  p.body{margin-top:16px;color:#c9c3b4;max-width:640px}
-  .latin{margin-top:36px;padding:22px 24px;border-left:3px solid var(--oat);background:#1a1a1a}
-  .latin .l1{font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--oat)}
-  .latin .l1 i{font-weight:600}
-  .latin .l2{color:#c9c3b4;margin-top:6px}
-  .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-  .btn{display:inline-block;background:var(--oat);color:var(--black);font-weight:600;text-decoration:none;padding:15px 26px;border-radius:999px;font-size:16px}
-  .btn:hover{background:#e2d3b4}
-  .btn-ghost{display:inline-block;border:1px solid #555;color:var(--paper);text-decoration:none;padding:14px 24px;border-radius:999px;font-size:16px}
-  .btn-ghost:hover{border-color:var(--oat);color:var(--oat)}
-  .privacy{margin-top:14px;font-size:13px;color:#a39e90;max-width:560px}
-  .privacy a{color:#c9c3b4}
-  .signup{margin-top:40px;max-width:560px}
-  .signup label{display:block;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--oat);margin-bottom:12px}
-  .signup .row{display:flex;gap:10px;flex-wrap:wrap}
-  .signup input[type=email]{flex:1 1 240px;min-width:0;background:rgba(0,0,0,.35);border:1px solid #55565c;color:var(--paper);font:inherit;font-size:16px;padding:14px 20px;border-radius:999px}
-  .signup input[type=email]:focus{outline:none;border-color:var(--oat)}
-  .signup button{border:0;cursor:pointer;font-family:inherit}
-  .signup .thanks{display:none;font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--oat)}
-  .signup.done .row,.signup.done label{display:none}
-  .signup.done .thanks{display:block}
-  .signup .thanks.back,.signup.done.returning .thanks:not(.back){display:none}
-  .signup.done.returning .thanks.back{display:block}
-  .cta.links{margin-top:40px}
-  footer{border-top:1px solid #2a2a2a;padding:26px 28px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13px;color:#8f8a7d}
-  footer a{color:#b9b4a8;text-decoration:none}
-  footer a:hover{color:var(--oat)}
-  @media (max-width:640px){
-    .wrap{padding:0 22px}
-    .hero{padding:56px 0 48px}
-    .signup{margin-top:32px}
-    main.wrap{padding-top:56px}
-  }
+:root{color-scheme:dark;--black:#000;--oat:#D3C4A8;--blue:#33445A;--gut:clamp(22px,4.5vw,72px)}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--black);color:var(--oat);font:17px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--oat);outline-offset:3px}
+[hidden]{display:none!important}
+h1,h2,.logo,.thanks{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-weight:400}
+
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(24px,4vh,44px) var(--gut) clamp(28px,5vh,56px);overflow:hidden}
+.hill{position:absolute;inset:0}
+.hill svg{display:block;overflow:visible;width:100%;height:100%}
+.hill path{fill:var(--blue)}
+.rider{position:absolute;left:51.9%;top:48%;width:24px;height:24px;margin:-26px 0 0 -12px;border-radius:50%;background:var(--oat)}
+.sky,.ground{position:relative}
+.brand{display:flex;align-items:baseline;gap:18px}
+.logo{font-weight:800;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(52px,5vw,76px);line-height:1}
+h1{margin-top:clamp(40px,9vh,104px);font-size:clamp(48px,6.4vw,112px);line-height:1;letter-spacing:-.02em}
+.ground{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px clamp(32px,8vw,140px);align-items:end}
+.note{max-width:34ch}
+label{display:block;margin-bottom:12px;font-size:19px}
+.row{display:flex;max-width:560px;background:var(--black);padding:6px}
+.row:focus-within{outline:2px solid var(--oat)}
+input{flex:1;height:54px;padding:0 18px;border:0;background:none;color:var(--oat);font:17px Inter,system-ui,sans-serif;outline:0}
+input::placeholder{color:#a39880;opacity:1}
+.row button{height:54px;padding:0 26px;border:0;background:var(--oat);color:var(--black);font:600 17px Inter,system-ui,sans-serif;cursor:pointer}
+.row button:hover{background:#e6dac3}
+.fine{margin-top:12px;font-size:14px}
+.thanks{font-size:28px;line-height:1.2}
+.link{border:0;background:none;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
+
+dialog{margin:auto;width:min(760px,100vw - 32px);max-height:88vh;overflow:auto;border:1px solid var(--oat);background:var(--black);color:var(--oat);padding:clamp(24px,5vw,52px)}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog button{margin-top:32px;height:48px;padding:0 24px;border:0;background:var(--oat);color:var(--black);font:600 16px Inter,sans-serif;cursor:pointer}
+h2{font-size:36px;line-height:1.1;margin-bottom:26px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:30px clamp(28px,4vw,64px)}
+dt{font-weight:600;margin-bottom:4px}
+dd{margin:0}
+footer{display:flex;flex-wrap:wrap;gap:10px 32px;padding:28px var(--gut)}
+
+footer span{margin-left:auto}
+
+@media(max-width:760px){
+  .hero{min-height:max(100svh,790px)}
+  .hill{top:24%;bottom:24%}
+  .ground,dl{grid-template-columns:1fr}
+  footer span{margin-left:0;width:100%}
+}
 </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="pron">Say &ldquo;SEK-oh&rdquo;</p>
-      <h1>seqo</h1>
-      <div class="tagline">The privilege to pursue.</div>
-      <p class="sub">Cycling kit for racing, gravel, and everything between.</p>
-
-      <!-- Sign-up form: posts to Kit (kit.com). Kit form 10348081. -->
-      <form class="signup" id="signup" action="https://app.kit.com/forms/10348081/subscriptions" method="post" target="kit-frame">
-        <label for="email">Join the drop-one list</label>
-        <div class="row">
-          <input type="email" id="email" name="email_address" placeholder="Your email" autocomplete="email" required>
-          <button class="btn" type="submit">Join</button>
-        </div>
-        <p class="thanks">You&rsquo;re on the list. You&rsquo;ll hear about drop one first.</p>
-        <p class="thanks back">You&rsquo;re already on the list. Sit tight, you&rsquo;ll be the first to know when drop one lands.</p>
+<header class="hero">
+  <div class="hill" aria-hidden="true">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 70C45 70 60 30 100 14V200H0Z"/></svg>
+    <i class="rider" id="rider"></i>
+  </div>
+  <div class="sky">
+    <div class="brand"><span class="logo">seqo</span><span>say “sek-oh”</span></div>
+    <h1>The privilege<br>to pursue</h1>
+  </div>
+  <div class="ground">
+    <p class="note">A new cycling clothing brand. The name comes from <i lang="la">sequor</i>, Latin for “I&nbsp;follow, I&nbsp;pursue”.</p>
+    <div>
+      <!-- Posts to Kit (kit.com), form 10348081. The reply loads in the hidden frame. -->
+      <form id="signup" action="https://app.kit.com/forms/10348081/subscriptions" method="post" target="kit-frame">
+        <label for="email">Hear first about the first drop</label>
+        <div class="row"><input type="email" id="email" name="email_address" placeholder="Your email" autocomplete="email" required><button type="submit">Sign up</button></div>
+        <p class="fine">We only email you about seqo. <button class="link" type="button" data-privacy>Privacy notes</button></p>
       </form>
-      <iframe name="kit-frame" title="sign-up" style="display:none"></iframe>
-      <p class="privacy">We only use your address to tell you about drop one &mdash; no spam, unsubscribe any time. <a href="privacy.html">Privacy</a>.</p>
+      <div id="done" role="status" hidden>
+        <p class="thanks" id="thanks"></p>
+        <p class="fine"><button class="link" type="button" id="again">Use another email</button></p>
+      </div>
+      <iframe name="kit-frame" title="Sign-up" hidden></iframe>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main class="wrap">
-    <h2>Drop one is in the making<span class="dot">.</span></h2>
-    <p class="lede">A road kit, coming soon.</p>
-    <p class="body">There is nothing to buy yet, and we would rather show you the real kit than a render. When the first samples are on the road, the people on the list hear it first.</p>
+<dialog id="privacy" aria-labelledby="ph">
+  <h2 id="ph">Privacy notes</h2>
+  <dl>
+    <div><dt>What we collect</dt><dd>Only the email address you type in the form, because you asked to join the list.</dd></div>
+    <div><dt>What we use it for</dt><dd>To tell you about the first drop and later seqo releases. We don’t sell it or share it with anyone else.</dd></div>
+    <div><dt>Who stores it</dt><dd>Kit (kit.com), the email service that runs our list for us.</dd></div>
+    <div><dt>How long we keep it</dt><dd>Until you unsubscribe or ask us to delete it. Every email has an unsubscribe link.</dd></div>
+    <div><dt>Your rights</dt><dd>You can see, correct or delete your data at any time. Write to info@seqocycling.com.</dd></div>
+    <div><dt>Who is responsible</dt><dd>seqo, Norway. You can complain to the Norwegian data protection authority at <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">datatilsynet.no</a>.</dd></div>
+  </dl>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
 
-    <div class="latin">
-      <div class="l1">seqo &mdash; from the Latin <i>sequor</i></div>
-      <div class="l2">I follow, I pursue.</div>
-    </div>
+<footer><a href="https://www.instagram.com/seqocycling/" target="_blank" rel="noopener">Instagram @seqocycling</a><a href="mailto:info@seqocycling.com">info@seqocycling.com</a><button class="link" type="button" data-privacy>Privacy notes</button><span>© <b id="year" style="font-weight:400">2026</b> seqo</span></footer>
 
-    <div class="cta links">
-      <a class="btn-ghost" href="mailto:info@seqocycling.com">info@seqocycling.com</a>
-      <a class="btn-ghost" href="https://www.instagram.com/seqocycling/" target="_blank" rel="noopener">Instagram &mdash; @seqocycling</a>
-    </div>
-  </main>
-
-  <footer>
-    <div>&copy; <span id="year">2026</span> seqo</div>
-    <div><a href="privacy.html">Privacy</a> &middot; <a href="mailto:info@seqocycling.com">info@seqocycling.com</a></div>
-  </footer>
 <script>
-  document.getElementById('year').textContent=new Date().getFullYear();
-  document.getElementById('signup').addEventListener('submit',function(){
-    var f=this; setTimeout(function(){f.classList.add('done')},400);
+{
+  const $=id=>document.getElementById(id),rider=$('rider');
+  $('year').textContent=new Date().getFullYear();
+
+  // The rider sits on the same curve as the hill, and climbs it when someone signs up.
+  const curve=(t,a,b,c,d)=>(1-t)**3*a+3*(1-t)**2*t*b+3*(1-t)*t*t*c+t**3*d;
+  const place=t=>{rider.style.left=curve(t,0,45,60,100)+'%';rider.style.top=curve(t,70,70,30,14)+'%'};
+  let frame;
+  const ride=(from,to)=>{
+    cancelAnimationFrame(frame);
+    if(matchMedia('(prefers-reduced-motion:reduce)').matches)return place(to);
+    const start=performance.now();
+    const step=now=>{
+      const p=Math.min((now-start)/1800,1),e=p<.5?2*p*p:1-(2-2*p)**2/2;
+      place(from+(to-from)*e);
+      if(p<1)frame=requestAnimationFrame(step);
+    };
+    frame=requestAnimationFrame(step);
+  };
+
+  document.querySelectorAll('[data-privacy]').forEach(b=>b.onclick=()=>$('privacy').showModal());
+
+  const form=$('signup'),done=$('done');
+  const thank=text=>{$('thanks').textContent=text;form.hidden=true;done.hidden=false};
+  form.onsubmit=()=>{
     try{localStorage.setItem('seqo_on_list','1')}catch(e){}
-  });
-  try{if(localStorage.getItem('seqo_on_list')){document.getElementById('signup').classList.add('done','returning')}}catch(e){}
+    // Wait a moment so the browser sends the form before it is cleared and hidden.
+    setTimeout(()=>{form.reset();thank('You’re on the list. You’ll hear about the first drop before anyone else.');ride(.5,.92)},400);
+  };
+  $('again').onclick=()=>{done.hidden=true;form.hidden=false;ride(.92,.5);$('email').focus()};
+  try{
+    if(localStorage.getItem('seqo_on_list')){thank('You’re already on the list. You’ll be first to know when the first drop lands.');place(.92)}
+  }catch(e){}
+}
 </script>
 </body>
 </html>
