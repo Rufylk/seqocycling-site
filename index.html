@@ -54,9 +54,6 @@ input::placeholder{color:#a39880;opacity:1}
 .thanks{font-size:28px;line-height:1.2}
 .link{border:0;background:none;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
 
-dialog{margin:auto;width:min(760px,100vw - 32px);max-height:88vh;overflow:auto;border:1px solid var(--oat);background:var(--black);color:var(--oat);padding:clamp(24px,5vw,52px)}
-dialog::backdrop{background:rgba(0,0,0,.7)}
-dialog button{margin-top:32px;height:48px;padding:0 24px;border:0;background:var(--oat);color:var(--black);font:600 16px Inter,sans-serif;cursor:pointer}
 h2{font-size:36px;line-height:1.1;margin-bottom:26px}
 dl{display:grid;grid-template-columns:1fr 1fr;gap:30px clamp(28px,4vw,64px)}
 dt{font-weight:600;margin-bottom:4px}
@@ -110,7 +107,7 @@ footer span{margin-left:auto}
       <form id="signup" action="https://app.kit.com/forms/10348081/subscriptions" method="post" target="kit-frame">
         <label for="email">Hear about the first drop</label>
         <div class="row"><input type="email" id="email" name="email_address" placeholder="Your email" autocomplete="email" required><button type="submit">Sign up</button></div>
-        <p class="fine">We only email you about seqo. <button class="link" type="button" data-privacy>Privacy notes</button></p>
+        <p class="fine">By signing up you agree to get emails from seqo. Unsubscribe anytime. <a href="privacy.html">Privacy</a></p>
       </form>
       <div id="done" role="status" hidden>
         <p class="thanks" id="thanks"></p>
@@ -121,20 +118,7 @@ footer span{margin-left:auto}
   </div>
 </header>
 
-<dialog id="privacy" aria-labelledby="ph">
-  <h2 id="ph">Privacy notes</h2>
-  <dl>
-    <div><dt>What we collect</dt><dd>Only the email address you type in the form, because you asked to join the list.</dd></div>
-    <div><dt>What we use it for</dt><dd>To tell you about the first drop and later seqo releases. We don’t sell it or share it with anyone else.</dd></div>
-    <div><dt>Who stores it</dt><dd>Kit (kit.com), the email service that runs our list for us.</dd></div>
-    <div><dt>How long we keep it</dt><dd>Until you unsubscribe or ask us to delete it. Every email has an unsubscribe link.</dd></div>
-    <div><dt>Your rights</dt><dd>You can see, correct or delete your data at any time. Write to info@seqocycling.com.</dd></div>
-    <div><dt>Who is responsible</dt><dd>seqo, Norway. You can complain to the Norwegian data protection authority at <a href="https://www.datatilsynet.no" target="_blank" rel="noopener">datatilsynet.no</a>.</dd></div>
-  </dl>
-  <form method="dialog"><button>Close</button></form>
-</dialog>
-
-<footer><a href="https://www.instagram.com/seqocycling/" target="_blank" rel="noopener">Instagram @seqocycling</a><a href="mailto:info@seqocycling.com">info@seqocycling.com</a><button class="link" type="button" data-privacy>Privacy notes</button><span>© <b id="year" style="font-weight:400">2026</b> seqo</span></footer>
+<footer><a href="https://www.instagram.com/seqocycling/" target="_blank" rel="noopener">Instagram @seqocycling</a><a href="mailto:info@seqocycling.com">info@seqocycling.com</a><a href="privacy.html">Privacy</a><span>© <b id="year" style="font-weight:400">2026</b> seqo</span></footer>
 
 <script>
 {
@@ -156,8 +140,6 @@ footer span{margin-left:auto}
     };
     frame=requestAnimationFrame(step);
   };
-
-  document.querySelectorAll('[data-privacy]').forEach(b=>b.onclick=()=>$('privacy').showModal());
 
   const form=$('signup'),done=$('done');
   const thank=text=>{$('thanks').textContent=text;form.hidden=true;done.hidden=false};
